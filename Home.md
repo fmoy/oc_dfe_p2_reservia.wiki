@@ -49,7 +49,7 @@
 | ------ |
 | [Accessibilité](https://www.slideshare.net/MathildeBuenerd/introduction-to-web-accessibility-148267252) |
 | [Viewport et responsive](https://www.alsacreations.com/article/lire/1490-comprendre-le-viewport-dans-le-web-mobile.html) |
-| [Mobile first](https://blog.smartkeyword.io/open-graph-twitter-card-guide-ultime-seo/) |
+| [Mobile first](https://fredericgonzalo.com/2017/02/21/mobile-first-adaptatif-responsive-sy-retrouver) |
 | [Developpeur roadmap](https://roadmap.sh/frontend) |
 | [CDN](https://www.ovh.com/fr/cdn/avantages.xml#:~:text=Si%20la%20cible%20internationale%20compte,chacun%20de%20vos%20pays%20cible) |
 
